@@ -1,0 +1,6 @@
+{
+  "name": "SafeRoute Indonesia — Sistem Informasi Geografis Pemantauan Banjir",
+  "description": "Aplikasi Sistem Informasi Geografis (SIG) untuk pemantauan genangan air, pemetaan wilayah rawan banjir, laporan kejadian masyarakat, dan lokasi evakuasi bencana di Indonesia berbasis database spasial MySQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

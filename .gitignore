@@ -1,0 +1,17 @@
+node_modules/
+saferoute-backend/node_modules/
+saferoute-frontend/node_modules/
+build/
+dist/
+saferoute-backend/dist/
+saferoute-frontend/dist/
+coverage/
+data/
+.aistudio/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+!saferoute-backend/.env.example
+!saferoute-frontend/.env.example
